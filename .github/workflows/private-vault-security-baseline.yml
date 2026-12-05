@@ -27,4 +27,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Scan tracked files for high-confidence secret patterns
-        run: python3 scripts/security/scan_tracked_files.py
+        run: |
+          python3 -m py_compile scripts/security/scan_tracked_files.py
+          python3 scripts/security/scan_tracked_files.py
