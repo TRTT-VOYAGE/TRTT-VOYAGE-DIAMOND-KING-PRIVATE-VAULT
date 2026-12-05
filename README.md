@@ -12,6 +12,13 @@
 
 </div>
 
+
+<div align="center">
+
+<img src="assets/brand/diamond-king-private-vault.svg" alt="Diamond King Private Vault original shield SVG" width="100%" />
+
+</div>
+
 ---
 
 <div align="center">
