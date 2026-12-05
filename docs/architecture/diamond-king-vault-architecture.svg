@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
+  <title id="title">Diamond King Sovereign Memory Vault Architecture</title>
+  <desc id="desc">A governed architecture showing Founder direction, identity and memory core, reasoning, orchestration, tools, verification, approval gate, and independent repositories.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090D18"/><stop offset="1" stop-color="#151B2D"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B7792B"/><stop offset="0.5" stop-color="#F4D27A"/><stop offset="1" stop-color="#B7792B"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#164E63"/><stop offset="1" stop-color="#0E7490"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".35"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#D6A542"/></marker>
+    <style>
+      .h{font:700 28px Arial,sans-serif;fill:#F8FAFC}.sub{font:400 15px Arial,sans-serif;fill:#AAB6CA}
+      .k{font:700 16px Arial,sans-serif;fill:#F8FAFC}.p{font:400 13px Arial,sans-serif;fill:#C4CDDA}
+      .tag{font:700 11px Arial,sans-serif;letter-spacing:1.2px;fill:#F4D27A}
+      .node{fill:#1B2438;stroke:#59677F;stroke-width:1.4}.gold{stroke:#D6A542;stroke-width:2}
+      .line{stroke:#D6A542;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+      .dash{stroke:#6C829D;stroke-width:1.5;stroke-dasharray:7 7;fill:none}
+    </style>
+  </defs>
+  <rect width="1440" height="920" rx="28" fill="url(#bg)"/>
+  <circle cx="1260" cy="115" r="220" fill="#D6A542" opacity=".045"/>
+  <circle cx="120" cy="790" r="260" fill="#22D3EE" opacity=".035"/>
+  <text x="72" y="72" class="tag">TRTT VOYAGE · DR-DK SOVEREIGN AI OS</text>
+  <text x="72" y="116" class="h" font-size="34">DIAMOND KING · SOVEREIGN MEMORY VAULT</text>
+  <text x="72" y="148" class="sub">A private continuity layer with governed routing, verifiable execution and human authority</text>
+  <rect x="72" y="184" width="1296" height="84" rx="18" fill="#171F31" stroke="url(#gold)" stroke-width="1.8"/>
+  <text x="100" y="216" class="tag">01 · FOUNDER DIRECTION</text>
+  <text x="100" y="245" class="k">Canonical identity · goals · constraints · explicit approvals</text>
+  <text x="1300" y="235" text-anchor="end" class="p">Human authority</text>
+  <path d="M720 268 V310" class="line"/>
+  <rect x="72" y="312" width="1296" height="126" rx="18" class="node gold" filter="url(#shadow)"/>
+  <text x="100" y="344" class="tag">02 · CONTINUITY CORE</text>
+  <rect x="100" y="362" width="260" height="54" rx="12" fill="#292B32" stroke="#D6A542"/>
+  <text x="230" y="385" text-anchor="middle" class="k">Identity Registry</text><text x="230" y="404" text-anchor="middle" class="p">canonical declaration</text>
+  <rect x="390" y="362" width="260" height="54" rx="12" fill="#292B32" stroke="#D6A542"/>
+  <text x="520" y="385" text-anchor="middle" class="k">Memory Ledger</text><text x="520" y="404" text-anchor="middle" class="p">dated · append-only</text>
+  <rect x="680" y="362" width="260" height="54" rx="12" fill="#292B32" stroke="#D6A542"/>
+  <text x="810" y="385" text-anchor="middle" class="k">Decision Records</text><text x="810" y="404" text-anchor="middle" class="p">source · scope · outcome</text>
+  <rect x="970" y="362" width="360" height="54" rx="12" fill="#292B32" stroke="#D6A542"/>
+  <text x="1150" y="385" text-anchor="middle" class="k">Recovery & Provenance</text><text x="1150" y="404" text-anchor="middle" class="p">integrity · restore evidence</text>
+  <path d="M720 438 V476" class="line"/>
+  <rect x="72" y="478" width="390" height="120" rx="18" class="node" filter="url(#shadow)"/>
+  <text x="100" y="510" class="tag">03 · REASONING LAYER</text>
+  <text x="100" y="542" class="k">Context · planning · task shaping</text>
+  <text x="100" y="568" class="p">Interprets instructions; does not invent proof</text>
+  <rect x="525" y="478" width="390" height="120" rx="18" class="node" filter="url(#shadow)"/>
+  <text x="553" y="510" class="tag">04 · ORCHESTRATION LAYER</text>
+  <text x="553" y="542" class="k">Route · isolate · sequence · approve</text>
+  <text x="553" y="568" class="p">Make.com-like visual flow concept; runtime TBD</text>
+  <rect x="978" y="478" width="390" height="120" rx="18" class="node" filter="url(#shadow)"/>
+  <text x="1006" y="510" class="tag">05 · TOOL ADAPTERS</text>
+  <text x="1006" y="542" class="k">GitHub · connected services · APIs</text>
+  <text x="1006" y="568" class="p">Each integration independently verified</text>
+  <path d="M462 538 H523" class="line"/><path d="M915 538 H976" class="line"/>
+  <path d="M1173 598 V642 H720 V668" class="line"/>
+  <rect x="72" y="670" width="600" height="112" rx="18" class="node" filter="url(#shadow)"/>
+  <text x="100" y="702" class="tag">06 · VERIFICATION & AUDIT</text>
+  <text x="100" y="734" class="k">Tests · diff review · read-back · CI · evidence log</text>
+  <text x="100" y="760" class="p">PASS / FAIL / NOT TESTED / BLOCKED — never assumed</text>
+  <rect x="768" y="670" width="600" height="112" rx="18" fill="#202B30" stroke="#67E8F9" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="796" y="702" class="tag" fill="#67E8F9">07 · HUMAN APPROVAL GATE</text>
+  <text x="796" y="734" class="k">Owner review for sensitive or high-impact actions</text>
+  <text x="796" y="760" class="p">No unapproved publishing · deployment · destructive change</text>
+  <path d="M672 726 H766" class="line"/>
+  <text x="72" y="836" class="tag">INDEPENDENT REPOSITORY DOMAINS</text>
+  <text x="72" y="864" class="p">OS governance · Command Center · Ideas Godown · Private Vault · ALL-LIVE · SaaS · Learning · Profile · Backup</text>
+  <text x="1368" y="895" text-anchor="end" class="p">Concept architecture · not a claim of live end-to-end integration</text>
+</svg>
