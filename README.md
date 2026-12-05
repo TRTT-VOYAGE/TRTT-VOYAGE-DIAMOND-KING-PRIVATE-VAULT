@@ -215,3 +215,16 @@ Keep handoffs short, actionable, and truthful.
 TRTT VOYAGE 🚢 · RISE FROM ASHES
 
 </div>
+
+
+## 11 · Security, privacy & licensing
+
+- Repository visibility: **PRIVATE** (verified on GitHub 2026-12-05).
+- Security reporting and response: [SECURITY.md](SECURITY.md).
+- Proprietary rights notice: [LICENSE](LICENSE). No public reuse or redistribution permission is granted for original TRTT VOYAGE materials.
+- Third-party attribution and provenance: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+- Secret hygiene: tracked-file scanner at `scripts/security/scan_tracked_files.py`, run by the read-only Security Baseline workflow.
+- Dependency update monitoring: GitHub Actions updates are configured in `.github/dependabot.yml`.
+- Local credential exclusions: `.gitignore`.
+
+**Important:** private visibility and repository files do not automatically enable GitHub secret scanning, push protection, Dependabot alerts, branch protection, required reviews, enforced 2FA, or tested backups. These platform controls require separate live verification in GitHub settings. See [the security checklist](docs/SECURITY-HARDENING-CHECKLIST.md).
