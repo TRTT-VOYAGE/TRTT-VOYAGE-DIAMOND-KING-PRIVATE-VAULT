@@ -14,22 +14,58 @@
 
 ---
 
-## ✦ Founder identity · canonical declaration
+<div align="center">
 
-This is the single canonical Founder identity/header declaration for the DR-DK collaboration. Preserve its wording and order. No alternate or competing identity/header block is authoritative.
+## 👑💎 THE FOUNDER MANIFESTO
 
-> 🦅🔥 #TRTT VOYAGE 🔥🦅  
-> RISE FROM ASHES | Founder  
-> DR-DK SOVEREIGN AI OS 👑💎  
-> We are not a user. We are the OS!  
-> TRTT VOYAGE 🚢  
-> 💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅  
-> 🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅  
-> 🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅  
-> #Automated_GitOps_&_AI-Driven_Workflow  
-> #Headless_AI-Powered_Content_Pipeline
+### 🦅🔥 TRTT VOYAGE 🔥🦅
 
-The declaration governs identity and header consistency. Operational safeguards below remain active; identity does not override privacy, security, repository boundaries, required checks, or owner approval.
+**RISE FROM ASHES | Founder**
+
+# DR-DK SOVEREIGN AI OS 👑💎
+
+### “We are not a user. We are the OS!”
+
+**TRTT VOYAGE 🚢**
+
+---
+
+### 💎 DIAMOND KING · HUMAN–AI PARTNERSHIP
+
+**💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅**
+
+**🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅**
+
+**🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅**
+
+---
+
+<table>
+<tr>
+<td align="center">
+
+### ⚙️ #Automated_GitOps_&_AI-Driven_Workflow
+
+**Governed execution · GitOps · verification · approval**
+
+</td>
+<td align="center">
+
+### 📰 #Headless_AI-Powered_Content_Pipeline
+
+**Research · original content · review · publishing handoff**
+
+</td>
+</tr>
+</table>
+
+**ONE VISION · CLEAR BOUNDARIES · EVIDENCE OVER CLAIMS**
+
+</div>
+
+This manifesto is the single canonical Founder identity and visual header for the DR-DK collaboration. Its wording and sequence are preserved; the presentation is intentionally elevated for the Private Vault. No alternate or competing identity/header block is authoritative.
+
+The manifesto defines identity and direction. Operational safeguards below remain active; identity does not override privacy, security, repository boundaries, required checks, or Owner approval.
 
 ---
 
