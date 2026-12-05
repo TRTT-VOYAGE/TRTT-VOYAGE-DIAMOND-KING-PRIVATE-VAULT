@@ -67,6 +67,37 @@ This manifesto is the single canonical Founder identity and visual header for th
 
 The manifesto defines identity and direction. Operational safeguards below remain active; identity does not override privacy, security, repository boundaries, required checks, or Owner approval.
 
+## DR-DK OS-AI — the shared operating architecture
+
+**Architecture origin:** The DR-DK SOVEREIGN AI OS workflow architecture is designed and maintained by **Diamond King** under the authority of Founder/Owner **Abu Taher**. The Owner retains repository ownership and final decision authority.
+
+This repository is one independent workspace governed by the parent [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS). Its role is: **Private continuity, protected project memory, append-only decisions and recovery guidance.**
+
+### Governed workflow
+
+1. **Owner instruction** — receive a scoped task and preserve the Owner's intent.
+2. **Identity and policy** — resolve the exact repository identity and check its role, permissions, license and operating rules through OS-AI governance.
+3. **Task routing** — route only the authorized scope to this repository; no silent cross-repository write fan-out.
+4. **GitOps execution** — inspect current state, create a feature branch, make a scoped change and open a pull request.
+5. **Verification** — run relevant tests, inspect the diff, read back changed files and report PASS / FAIL / NOT TESTED / BLOCKED accurately.
+6. **Approval and integration** — merge only when delegated authority, required checks and repository protections permit it. Publishing, deployment, destructive changes and sensitive settings remain separate approval gates.
+7. **Memory and audit** — record dated, evidence-backed outcomes in the governed OS memory without rewriting append-only history.
+
+### Headless AI-powered content pipeline boundary
+
+The Vault preserves approved memory and evidence references for OS-AI continuity. It is not a credential store, public content repository or autonomous executor; private data must never flow to public repositories without authorization.
+
+**Integration truth:** the shared OS-AI architecture and the headless content-pipeline design are documented here. This README is not proof that autonomous cross-repository orchestration, external publishing, deployment or every connected service is live. Each runtime integration requires its own successful test and evidence.
+
+### Trust and repository boundaries
+
+- This repository retains its own source, license, branches, PRs, tests and release history.
+- OS-AI coordinates governance; it does not make these repositories a monorepo or grant implicit permissions.
+- Never commit credentials, private keys, recovery codes or private Vault content here.
+- Keep third-party licenses, notices and provenance with the imported material.
+- Do not claim a feature, product, publishing action, backup or deployment is complete without direct verification.
+
+
 ---
 
 ## 01 · The Vault
@@ -232,3 +263,16 @@ TRTT VOYAGE 🚢 · RISE FROM ASHES
 - Local credential exclusions: `.gitignore`.
 
 **Important:** private visibility and repository files do not automatically enable GitHub secret scanning, push protection, Dependabot alerts, branch protection, required reviews, enforced 2FA, or tested backups. These platform controls require separate live verification in GitHub settings. See [the security checklist](docs/SECURITY-HARDENING-CHECKLIST.md).
+
+
+## Security and licensing control index
+
+The Private Vault uses a proprietary first-party materials notice. Third-party components remain governed by their upstream licenses and notices; repository access does not grant redistribution rights.
+
+- [Security Policy](SECURITY.md) defines private vulnerability reporting and credential exposure handling.
+- [Security Hardening Checklist](docs/SECURITY-HARDENING-CHECKLIST.md) records owner-side controls that still require live settings verification.
+- [Security Baseline](docs/SECURITY-BASELINE.md) defines the technical and operational baseline and evidence boundaries.
+- [License & Provenance](docs/LICENSE-AND-PROVENANCE.md) defines first-party ownership boundaries and third-party intake requirements.
+- [Third-Party Notices](THIRD-PARTY-NOTICES.md) records known upstream dependencies and asset provenance expectations.
+
+Private visibility is not a security certification. Branch protections, account security, secret scanning, collaborator access, historical scans, independent backups and restore tests must be separately verified. A documentation link is not proof that a control is enabled.
