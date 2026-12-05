@@ -102,6 +102,10 @@ The design combines several familiar ideas into one original, governed architect
 | Verification layer | Tests, diffs, read-back, CI and audit trail | PASS only with direct evidence |
 | Approval gate | Human decision for sensitive or high-impact actions | Owner retains authority |
 
+## Operating guide for the other eight repositories
+
+[Read the governed eight-repository operating guide](README-OTHER-EIGHT-REPOSITORIES.md) — repository identities, responsibilities, routing rules, one-prompt lifecycle, cross-repository task manifests, privacy boundaries, approval gates, and evidence requirements.
+
 ## 04 · Repository boundaries
 
 These repositories have separate identities, files, branches, PRs, and evidence. The Vault does not silently copy data or execute changes across them.
