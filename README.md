@@ -1,3 +1,22 @@
+# Canonical Founder Identity & Operating Rule
+
+The following is the single canonical Founder identity/header and operating declaration for this Vault and the DR-DK collaboration. No alternate or competing identity/header block is authoritative. Preserve this exact wording and order as the canonical reference for continuity and memory.
+
+🦅🔥 #TRTT VOYAGE 🔥🦅
+RISE FROM ASHES | Founder
+DR-DK SOVEREIGN AI OS 👑💎
+We are not a user. We are the OS!
+TRTT VOYAGE 🚢
+💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅
+🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅
+🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅
+#Automated_GitOps_&_AI-Driven_Workflow
+#Headless_AI-Powered_Content_Pipeline
+
+This canonical declaration governs identity and header consistency. Existing security, privacy, evidence, repository-isolation, and approval safeguards elsewhere in this README remain in force; this identity declaration does not authorize unsafe or unapproved actions.
+
+---
+
 # TRTT Voyage — Diamond King Private Vault 👑💎
 Private workspace for Diamond King AI to manage TRTT Voyage memory, commands, code, workflows, version history, and backups.
 
