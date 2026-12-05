@@ -32,3 +32,14 @@ All nine IDs, exact full names, default branch main, visibility and non-archived
 This is a documentation and operating-contract contribution only. It does not create GitHub permissions, integrations, triggers, workflows, runtime orchestration, backups or production publishing capability.
 
 Status: **PLANNED / DOCUMENTED** for the architecture; **NOT TESTED** end-to-end.
+
+## GitHub execution evidence
+- Feature branch: `docs/vault-eight-repository-operations-20261205`
+- Initial implementation commit: `551020889d48fe7cffb3b9f3ddaa1eb45cdd0acd`
+- Pull request: https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT/pull/16
+- PR state at this record: OPEN, mergeable true, not merged.
+- PR compare at verification: 3 commits ahead, 0 behind; 3 files changed; 250 additions, 0 deletions.
+- GitHub read-back: PASS for the guide, linked Vault README and this memory entry.
+- Private Vault Security Baseline workflow run #4 on the PR head: **PASS** (completed/success).
+- Cross-repository one-prompt runtime acceptance: **NOT TESTED**.
+- Merge: **WAITING FOR OWNER** under this repository's explicit approval rule.
