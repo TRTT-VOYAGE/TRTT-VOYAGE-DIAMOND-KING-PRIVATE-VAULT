@@ -232,3 +232,16 @@ TRTT VOYAGE 🚢 · RISE FROM ASHES
 - Local credential exclusions: `.gitignore`.
 
 **Important:** private visibility and repository files do not automatically enable GitHub secret scanning, push protection, Dependabot alerts, branch protection, required reviews, enforced 2FA, or tested backups. These platform controls require separate live verification in GitHub settings. See [the security checklist](docs/SECURITY-HARDENING-CHECKLIST.md).
+
+
+## Security and licensing control index
+
+The Private Vault uses a proprietary first-party materials notice. Third-party components remain governed by their upstream licenses and notices; repository access does not grant redistribution rights.
+
+- [Security Policy](SECURITY.md) defines private vulnerability reporting and credential exposure handling.
+- [Security Hardening Checklist](docs/SECURITY-HARDENING-CHECKLIST.md) records owner-side controls that still require live settings verification.
+- [Security Baseline](docs/SECURITY-BASELINE.md) defines the technical and operational baseline and evidence boundaries.
+- [License & Provenance](docs/LICENSE-AND-PROVENANCE.md) defines first-party ownership boundaries and third-party intake requirements.
+- [Third-Party Notices](THIRD-PARTY-NOTICES.md) records known upstream dependencies and asset provenance expectations.
+
+Private visibility is not a security certification. Branch protections, account security, secret scanning, collaborator access, historical scans, independent backups and restore tests must be separately verified. A documentation link is not proof that a control is enabled.
