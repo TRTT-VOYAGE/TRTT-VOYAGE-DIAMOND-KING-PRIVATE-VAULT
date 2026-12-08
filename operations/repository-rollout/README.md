@@ -1,8 +1,8 @@
 # 251-repository GitOps rollout
 
-**Inventory date:** 2026-12-08  
-**Owner:** TRTT-VOYAGE (GitHub owner ID 112194363)  
-**Inventory:** [2026-12-08-inventory.json](./2026-12-08-inventory.json)
+- **Inventory date:** 2026-12-08
+- **Owner:** TRTT-VOYAGE (GitHub owner ID 112194363)
+- **Inventory:** [2026-12-08-inventory.json](./2026-12-08-inventory.json)
 
 ## Verified inventory totals
 
