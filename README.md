@@ -140,9 +140,11 @@ The design combines several familiar ideas into one original, governed architect
 | Verification layer | Tests, diffs, read-back, CI and audit trail | PASS only with direct evidence |
 | Approval gate | Human decision for sensitive or high-impact actions | Owner retains authority |
 
-## Operating guide for the other eight repositories
+## 13-repository Master Blueprint
 
-[Read the governed eight-repository operating guide](README-OTHER-EIGHT-REPOSITORIES.md) — repository identities, responsibilities, routing rules, one-prompt lifecycle, cross-repository task manifests, privacy boundaries, approval gates, and evidence requirements.
+[Open the private 13-repository Master Blueprint](docs/TRTT-VOYAGE-13-REPOSITORY-MASTER-BLUEPRINT-V1.md) — portfolio map, product factory, design and technology standards, GitHub SEO Spider Web, headless publishing, GitOps, privacy boundaries and market-release gates.
+
+[Legacy nine-repository operating guide](README-OTHER-EIGHT-REPOSITORIES.md) is retained as historical reference; it is not the current 13-repository inventory.
 
 ## 04 · Repository boundaries
 
@@ -150,15 +152,19 @@ These repositories have separate identities, files, branches, PRs, and evidence.
 
 | Repository | Role |
 |---|---|
-| [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Governance, architecture, registry, orchestration policy |
-| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Owner command desk and trigger interface |
-| [DR-DK Ideas Godown](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) | Private ideas and research intake |
-| **Diamond King Private Vault** | Private continuity, decisions and recovery guidance |
-| [TRTT Voyage ALL-LIVE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) | Website and reviewed content assets |
-| [DR-DK SaaS NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) | Independent browser tools and SaaS products |
-| [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) | Learning and project milestones |
+| [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Governance and orchestration control plane |
+| [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Owner command desk and evidence interface |
+| [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) | Python learning and practice |
+| [DR-DK SaaS NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) | SaaS product portfolio |
+| [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE) | Main public website hub |
+| [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) | Learning and build milestones |
+| [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Public constitution and engineering standards |
+| [Private Algorithm Free Utility Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) | Public free tools |
 | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | Founder profile and public portfolio |
-| [ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) | Backup copy; not canonical source of truth |
+| [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing and editorial platform |
+| [DR-DK Ideas Godown](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) | Private ideas and research warehouse |
+| **Diamond King Private Vault** | Private continuity, decisions and recovery guidance |
+| [ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) | Private recovery copy; not canonical source of truth |
 
 ## 05 · Memory design
 
@@ -203,7 +209,7 @@ This is the documented workflow model. It does not by itself prove a live autono
 ## 07 · Governance & trust boundaries
 
 - Never commit directly to `main` for assistant-authored changes; use a feature branch and PR.
-- The assistant may merge a clearly scoped PR under the Owner's standing delegation only after required checks, target, scope, and mergeability are verified.
+- The assistant prepares PRs only. Abu Taher reviews and merges; no AI self-approval or merge.
 - Stop on failed checks, conflicts, missing permissions, or platform protections. Never bypass safeguards to force a green result.
 - No deletion, history rewrite, bulk export, permission change, visibility change, secret rotation, or restore operation without explicit authorization.
 - No production publishing or deployment is implied by documentation or a merged README.
