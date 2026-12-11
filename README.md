@@ -289,3 +289,9 @@ The Private Vault uses a proprietary first-party materials notice. Third-party c
 - [Third-Party Notices](THIRD-PARTY-NOTICES.md) records known upstream dependencies and asset provenance expectations.
 
 Private visibility is not a security certification. Branch protections, account security, secret scanning, collaborator access, historical scans, independent backups and restore tests must be separately verified. A documentation link is not proof that a control is enabled.
+
+---
+
+## Copyright — 2027
+
+© 2027 TRTT VOYAGE. All rights reserved for original TRTT Voyage materials in this repository. Third-party materials remain subject to their respective copyrights, licences, and attribution requirements.
