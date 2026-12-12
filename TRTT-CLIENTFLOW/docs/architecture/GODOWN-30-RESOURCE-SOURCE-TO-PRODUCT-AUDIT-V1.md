@@ -2,7 +2,7 @@
 
 **Owner:** Abu Taher  
 **Prepared:** 2026-12-12  
-**Status:** BATCH 1–2 SOURCE TRIAGE COMPLETE · BATCH 3 DEEP REVIEW PENDING  
+**Status:** BATCH 1–3 SOURCE-TO-PRODUCT TRIAGE COMPLETE · DEEP SECURITY / DEPENDENCY REVIEW PENDING  
 **Destination:** Private Vault / TRTT-CLIENTFLOW  
 **Source inventory:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` — `governance/registry/godown-30-resource-promotion-plan.json`  
 **Godown snapshot recorded by registry:** `2fbab54d1c32673c68c2014b641aac180011d508`
@@ -231,9 +231,99 @@ Evidence:
 **Batch 2 source-to-product classification: 10/10.** Root README/license and selected manifest evidence were inspected as recorded above.  
 **Full legal clearance: 0/10. Security review: 0/10. Dependency/SBOM review: 0/10. Code transfer: 0/10.**
 
-## 7. All 30 — CLIENTFLOW product-fit routing
+## 7. Batch 3 — source evidence and CLIENTFLOW fit (21–30)
 
-The following entries retain the canonical registry's prior route/rights decision and add a CLIENTFLOW fit assessment. Batch 3 entries remain **catalog-level triage only**, not deep source audits.
+### 21 — autoclip
+- Fork of `zhouxiaoka/autoclip`; current `main` SHA: `559f01900aed62ca8bc9244d7bd7092ab29bd82e`.
+- Root README and MIT LICENSE inspected; pyproject.toml inspected. Python >=3.10; declared dependencies include python-multipart and python-jose. Package data includes ONNX models, fonts, lexicons, templates and media assets with separate asset/license files.
+- Prior registry snapshot reported 208 commits behind; current divergence was not recomputed.
+- Product fit: none for CLIENTFLOW MVP; media generation/processing is unrelated to client pipeline management.
+- Disposition: **NO CLIENTFLOW DEPENDENCY**. If a separate media product needs it, audit model/asset licenses, codecs, resource use and the full requirements tree.
+
+### 22 — t3code
+- Fork of `pingdotgg/t3code`; current `main` SHA: `9f96e0d9cb52e5c0e1f408c43d81e7a35a80c15f`.
+- Root README, MIT LICENSE, package.json and pnpm-lock presence inspected. Package scripts indicate a developer application with server, web and desktop modes, development database migration, metrics, and license synchronization.
+- Prior registry snapshot reported 2,671 commits behind; current divergence was not recomputed.
+- Product fit: developer tooling only; not a customer workflow module.
+- Disposition: **REFERENCE ONLY — NO CLIENTFLOW RUNTIME USE**. Large drift requires a full upstream/local delta review before any separate use.
+
+### 23 — claude-mem
+- Fork of `thedotmack/claude-mem`; current `main` SHA: `ad682a38da4cdbd2076451f595adc7db512a626c`.
+- Root README, Apache-2.0 LICENSE, NOTICE and package.json inspected. Package version 17.0.2; Node requirement `^20.19.0 || >=22.12.0`; includes SQLite plugin and worker/server scripts.
+- Prior registry snapshot reported 213 commits behind; current divergence was not recomputed.
+- Product fit: none for CRM data. Persistent memory systems can retain sensitive customer content and require explicit data lifecycle and privacy controls.
+- Disposition: **BLOCK FROM CLIENTFLOW CUSTOMER DATA**. Do not feed contact notes, messages, credentials or customer records into a developer-memory system.
+
+### 24 — plannotator
+- Fork of `backnotprop/plannotator`; current `main` SHA: `ea1b0ea8bcff8d554eb0a087b482766ab4fa4b42`.
+- Root README, SECURITY policy, dual `LICENSE-APACHE` and `LICENSE-MIT` texts, and package.json inspected.
+- Prior registry snapshot reported 2,449 commits behind; current divergence was not recomputed.
+- Product fit: software-plan review/approval UI reference only; not a CRM approval workflow without separate design.
+- Disposition: **REFERENCE ONLY**. Resolve dual-license scope and current upstream drift before any reuse.
+
+### 25 — DeepTutor
+- Fork of `HKUDS/DeepTutor`; current `main` SHA: `f6a45d6cc9e1a0c826bea206c9157238d4e131a9`.
+- Root README, Apache-2.0 LICENSE, Dockerfiles, Compose files and pyproject.toml inspected. Python requirement >=3.11 and multiple optional modules for server, parsing, video learning and other extensions.
+- Prior registry snapshot reported 610 commits behind; current divergence was not recomputed.
+- Product fit: no CLIENTFLOW MVP need; it is a learning/knowledge application.
+- Disposition: **NO CLIENTFLOW DEPENDENCY**. Any future knowledge feature requires separate data/model/dependency/license review and a distinct service boundary.
+
+### 26 — impeccable
+- Fork of `pbakaus/impeccable`; current `main` SHA: `2fc5e1459efbbf06d92c7306517c286bf12490cf`.
+- Root README, Apache-2.0 LICENSE, NOTICE.md and package.json inspected. Package version 4.11.1; Node >=18.19.0. NOTICE identifies third-party-derived design content.
+- Prior registry snapshot reported 571 commits behind; current divergence was not recomputed.
+- Product fit: design vocabulary and coding-agent guideline reference only.
+- Disposition: **REFERENCE ONLY**. Preserve NOTICE and third-party attributions; do not make it a runtime dependency.
+
+### 27 — gatherpress
+- Fork of `GatherPress/gatherpress`; current `develop` SHA: `f83a804e2583bd53f68e1f6b428b9a8cc756b363`.
+- Root README, `license.txt` (GPL version 2), SECURITY policy and package.json inspected. Package version 0.37.0-beta.2; package declares GPL-2.0-or-later and includes WordPress-specific packages and Playwright test tooling.
+- Prior registry snapshot reported 59 commits behind; current divergence was not recomputed.
+- Product fit: none for CLIENTFLOW; it is a WordPress community/events plugin.
+- Disposition: **BLOCKED FOR PRODUCT REUSE PENDING GPL DISTRIBUTION / LINKING REVIEW**. Do not vendor into CLIENTFLOW.
+
+### 28 — minimind
+- Fork of `jingyaogong/minimind`; current `master` SHA: `96de8920ad12d888fb5c1c8ab4a42065f4c2ed98`.
+- Root README, Apache-2.0 LICENSE and requirements.txt inspected. Requirements pin NumPy 1.26.4; PyTorch/torchvision lines are commented in the inspected requirements file. Model weights and datasets may carry separate terms.
+- Prior registry snapshot reported upstream-equal; current divergence was not recomputed.
+- Product fit: none for CLIENTFLOW MVP; small-model training/research is unrelated to contact and follow-up workflows.
+- Disposition: **RESEARCH REFERENCE ONLY**. No weights, datasets or model-serving dependencies imported.
+
+### 29 — OpenMausBot
+- Fork of `milind-soni/OpenMausBot`; current `main` SHA: `46f01612581aee649da4160f5d12e0031864c6972`.
+- Root README, Apache-2.0 LICENSE, NOTICE, SECURITY policy and package.json inspected. Package version 0.1.184; Node >=24; includes bot server, companion, MCP and control scripts.
+- NOTICE identifies third-party adapted components, including T3 Code, and must be retained/reviewed. Prior registry snapshot reported 2,067 commits behind; current divergence was not recomputed.
+- Product fit: no CRM core need; optional support/chat bot only after separate product and channel review.
+- Disposition: **HOLD — NOT FOR CLIENTFLOW MVP**. Third-party attribution, bot permissions, external action approval and credential isolation required before any separate use.
+
+### 30 — instagram-agent-skill
+- Fork of `Jakeschincariol/instagram-agent-skill`; current `main` SHA: `d03c56bb598be770c60b201f94237e5d1a4268a6`.
+- Root README and MIT LICENSE inspected. README describes 13 skills for operating an Instagram account.
+- Prior registry identifies an exact duplicate module already present in Godown; prior snapshot reported upstream-equal.
+- Product fit: none for CRM core. Social publishing/engagement is a separate, permission-sensitive channel workflow.
+- Disposition: **DUPLICATE — DO NOT IMPORT A SECOND COPY**. No automated social actions without separate explicit authorization and platform-policy review.
+
+## 8. Batch 3 result
+
+| Candidate | CLIENTFLOW fit | Current disposition | Deep review state |
+|---|---|---|---|
+| 21 AutoClip | None for MVP | No dependency | README, MIT, pyproject; model/assets rights pending |
+| 22 T3Code | Developer tooling only | Reference | README, MIT, package/lockfile; high drift |
+| 23 Claude-Mem | Not customer data | Block from CLIENTFLOW data | README, Apache, NOTICE, package metadata; privacy review pending |
+| 24 Plannotator | Plan approval reference | Reference | README, SECURITY, dual license, package |
+| 25 DeepTutor | None for MVP | No dependency | README, Apache, Docker/Compose, pyproject |
+| 26 Impeccable | Design guidance only | Reference | README, Apache, NOTICE, package |
+| 27 GatherPress | None | GPL specialist review | README, GPL-2.0 license, package |
+| 28 MiniMind | None for MVP | Research reference | README, Apache, requirements; weights/data terms pending |
+| 29 OpenMausBot | Not CRM core | Hold | README, Apache, NOTICE, SECURITY, package |
+| 30 Instagram Agent Skill | None for CRM core | Duplicate; no second import | README, MIT |
+
+**Batch 3 source-to-product classification: 10/10.** Root README/license and selected manifest evidence were inspected as recorded above.  
+**Full legal clearance: 0/10. Security review: 0/10. Dependency/SBOM review: 0/10. Code transfer: 0/10.**
+
+## 9. All 30 — CLIENTFLOW product-fit routing
+
+The following entries retain the canonical registry's prior route/rights decision and add a CLIENTFLOW fit assessment. All 30 now have source-to-product fit classifications. The depth of file/manifest evidence varies by candidate and is listed in the batch sections; no candidate has passed full security or dependency certification.
 
 | # | Candidate | CLIENTFLOW fit | Current route / stop condition |
 |---:|---|---|---|
@@ -288,7 +378,7 @@ Use the CLIENTFLOW product itself as the owner of its domain and data. Keep the 
 5. Add import/export, audit, retention and deletion tests.
 6. Only then assess optional integrations individually.
 
-## 9. Next audit work
+## 11. Next audit work
 
 - **Batch 2 (11–20):** pin current source SHAs; inspect full license/NOTICE, upstream delta, manifests/lockfiles, executable permissions and duplicate modules. Prioritize OpenClaw, Plugins, Stitch Skills, Security Audit Skill and CLI-Anything stop conditions.
 - **Batch 3 (21–30):** pin current source SHAs; inspect model/data/media rights, privacy, notices, external actions and stale fork divergence.
@@ -296,7 +386,7 @@ Use the CLIENTFLOW product itself as the owner of its domain and data. Keep the 
 - Produce one candidate dossier per resource only when source evidence has actually been inspected.
 - No candidate moves from HOLD without explicit per-resource Owner approval.
 
-## 10. Safety and execution record
+## 12. Safety and execution record
 
 | Action | Result |
 |---|---|
@@ -312,7 +402,7 @@ Use the CLIENTFLOW product itself as the owner of its domain and data. Keep the 
 | Security/vulnerability scan | NOT TESTED |
 | Browser end-to-end / tenant isolation | NOT TESTED |
 | Batch 2 source-to-product triage | PASS — 10/10 classified; deep dependency/security review pending |
-| Batch 3 deep source review | NOT STARTED |
+| Batch 3 source-to-product triage | PASS — 10/10 classified; deep dependency/security review pending |
 | Any source code copied or transferred | NO |
 | Any upstream repository modified | NO |
 | Any Actions workflow dispatched by this audit | NO |
