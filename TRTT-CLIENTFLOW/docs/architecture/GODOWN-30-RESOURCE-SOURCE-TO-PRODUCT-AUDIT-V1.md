@@ -93,11 +93,11 @@ Evidence:
 
 ### 07 — firecrawl
 - Fork of `firecrawl/firecrawl`; current `main` SHA: `cb8e1c09106eaa600dafad67806fbde5e0a708a8`.
-- Root README, full root AGPL-3.0 LICENSE, and Docker Compose file inspected.
+- Root README and AGPL-3.0 LICENSE file fetched; the license header confirms AGPL-3.0. Docker Compose file inspected. Full legal-obligation analysis is not performed here.
 - Docker Compose declares Redis, Postgres/NUQ and a Playwright microservice; this is a multi-service crawler stack, not a small embedded library.
 - Registry reports 41 commits behind at its 2026-12-05 snapshot; that lag figure is historical and was not recomputed in this review.
 - Product fit: at most a separate, optional research/website-ingestion service; not needed for contact, lead or follow-up workflows.
-- Disposition: **HOLD — SPECIALIST AGPL / NETWORK-SERVICE REVIEW**. Do not embed source or deploy as a CLIENTFLOW dependency. If a later customer requirement justifies crawling, evaluate a separately isolated service and data/robots/privacy controls.
+- Disposition: **HOLD — SPECIALIST AGPL / NETWORK-SERVICE REVIEW**. Do not embed source or deploy as a CLIENTFLOW dependency without a documented legal/architecture clearance. If a later customer requirement justifies crawling, evaluate a separately isolated service and data/robots/privacy controls.
 
 ### 08 — last30days-skill
 - Fork of `mvanhorn/last30days-skill`; current `main` SHA: `4b82dc4d3143a5af5918fb2ac4f13f36265326aa`.
@@ -117,11 +117,11 @@ Evidence:
 
 ### 10 — n8n
 - Fork of `n8n-io/n8n`; current `master` SHA: `fb1aec9c267dcf5684ef1820c65635141666a4ca`.
-- Root README, `LICENSE.md`, `LICENSE_EE.md`, package.json and pnpm workspace/lockfile presence inspected.
+- Root README and package.json inspected; `LICENSE.md` and `LICENSE_EE.md` text fetched. The Sustainable Use terms limit use to internal business or non-commercial/personal purposes; the Enterprise License states production use requires a valid Enterprise license. Full legal advice is outside this audit.
 - Root license is not a simple OSI MIT grant; repository includes Sustainable Use / Enterprise licensing boundaries. Package version 2.50.0; Node >=24; large monorepo with a 1.78 MB pnpm lockfile.
 - Registry reports 704 commits behind at its 2026-12-05 snapshot; not recomputed here.
 - Product fit: workflow orchestration reference only; CLIENTFLOW should own its own small, auditable workflow engine before considering an external orchestrator.
-- Disposition: **BLOCKED FOR COMMERCIAL EMBEDDING / VENDING PENDING SPECIALIST LICENSE REVIEW**. Do not vendor or make it a required runtime dependency.
+- Disposition: **BLOCKED FOR COMMERCIAL EMBEDDING / VENDING WITHOUT A VALID ENTERPRISE LICENSE AND SPECIALIST REVIEW**. The inspected Sustainable Use text limits usage to internal business or non-commercial/personal use; production use of Enterprise-covered software requires a valid Enterprise license. Do not vendor or make it a required runtime dependency.
 
 ## 4. Batch 1 result
 
