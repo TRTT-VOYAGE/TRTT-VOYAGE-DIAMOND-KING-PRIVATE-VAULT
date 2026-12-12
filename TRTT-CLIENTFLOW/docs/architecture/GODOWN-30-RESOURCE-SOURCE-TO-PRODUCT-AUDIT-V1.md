@@ -2,7 +2,7 @@
 
 **Owner:** Abu Taher  
 **Prepared:** 2026-12-12  
-**Status:** BATCH 1 TRIAGE COMPLETE · BATCH 2/3 DEEP REVIEW PENDING  
+**Status:** BATCH 1–2 SOURCE TRIAGE COMPLETE · BATCH 3 DEEP REVIEW PENDING  
 **Destination:** Private Vault / TRTT-CLIENTFLOW  
 **Source inventory:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` — `governance/registry/godown-30-resource-promotion-plan.json`  
 **Godown snapshot recorded by registry:** `2fbab54d1c32673c68c2014b641aac180011d508`
@@ -141,9 +141,99 @@ Evidence:
 **Batch 1 source-to-product classification: 10/10 classified.**  
 **Full legal clearance: 0/10. Security review: 0/10. Dependency/SBOM review: 0/10. Code transfer: 0/10.**
 
-## 5. All 30 — CLIENTFLOW product-fit routing
+## 5. Batch 2 — source evidence and CLIENTFLOW fit (11–20)
 
-The following entries retain the canonical registry's prior route/rights decision and add a CLIENTFLOW fit assessment. Batch 2 and 3 entries are **catalog-level triage only**, not deep source audits.
+### 11 — openclaw
+- Fork of `openclaw/openclaw`; current `main` SHA: `94ae31d8491dc0f3215f2acc94ee70032e5776e4`.
+- Root README, MIT LICENSE, SECURITY policy, Dockerfile, docker-compose, package.json and pnpm-lock presence inspected. Package metadata is large (158 KB); package version 2026.11.10.
+- Prior registry snapshot reported 4,084 commits behind; current divergence was not recomputed.
+- Product fit: no CLIENTFLOW MVP need; general agent runtime introduces unnecessary privileged tool/network/data access.
+- Disposition: **HOLD — NO CLIENTFLOW RUNTIME USE**. If separately justified later, isolate runtime, review all tools/permissions, credential boundaries, network egress, plugins and full dependency graph.
+
+### 12 — superpowers
+- Fork of `obra/superpowers`; current `main` SHA: `22f0b463e7a5e579904dd6211a520321035526f7`.
+- Root README, MIT LICENSE and package.json inspected; package version 7.0.2. README describes a software-development methodology for coding agents.
+- Prior registry snapshot reported upstream-equal; current divergence was not recomputed.
+- Product fit: development process/skill reference only, not a customer-facing CRM dependency.
+- Disposition: **REFERENCE ONLY — NO PRODUCT RUNTIME IMPORT**. Any skill adaptation requires attribution, instruction/prompt safety review and separate approval.
+
+### 13 — plugins
+- Fork of `cursor/plugins`; current `main` SHA: `b7b93c36be9bcc36a74db438e0fd385d660bc559`.
+- Root README identifies official Cursor plugins for developer tools, frameworks and SaaS products. Root LICENSE, LICENSE.md and NOTICE were not found in inspected paths.
+- Prior registry snapshot reported 59 commits behind; current divergence was not recomputed.
+- Product fit: none for CLIENTFLOW.
+- Disposition: **BLOCKED — MISSING ROOT LICENSE / RIGHTS NOT ESTABLISHED**. Do not copy plugin code, manifests, prompts or assets.
+
+### 14 — diagram-design
+- Fork of `cathrynlavery/diagram-design`; current `main` SHA: `795eec47fd376e5dda0b9e056a49520060cd2f13`.
+- Root README, MIT LICENSE and SECURITY policy inspected. README describes editorial diagram creation.
+- Prior registry snapshot reported 22 commits behind; current divergence was not recomputed.
+- Product fit: optional documentation/architecture diagram reference only; not a CRM runtime dependency.
+- Disposition: **REFERENCE ONLY**. Any reuse of code/assets requires full dependency and asset provenance review.
+
+### 15 — stitch-skills
+- Fork of `google-labs-code/stitch-skills`; current `main` SHA: `75f4696f162000fb69fca6a31489b5b21d47a506`.
+- Root README, Apache-2.0 LICENSE and SECURITY policy inspected. README identifies Google Stitch design skills/plugins.
+- Prior registry identifies an exact duplicate module already present in Godown.
+- Product fit: at most design workflow reference; no CRM data or runtime function.
+- Disposition: **DUPLICATE — DO NOT IMPORT A SECOND COPY**. Reconcile against the existing Godown module only.
+
+### 16 — opensre
+- Fork of `Tracer-Cloud/opensre`; current `main` SHA: `d3d0af888005dd6ed29cb5a5ec7223c6150b1fdf`.
+- Root README, Apache-2.0 LICENSE, Dockerfile, SECURITY policy and pyproject.toml inspected. README describes an agent for CI/CD reliability. Python requirement is >=3.12; declared dependencies include python-dotenv and google-api-python-client, with additional dependency constraints.
+- Prior registry snapshot reported 21 commits behind; current divergence was not recomputed.
+- Product fit: operations/CI reliability only, not client workflow functionality.
+- Disposition: **REFERENCE ONLY — OUTSIDE CLIENTFLOW MVP**. Do not grant it access to customer data or production credentials. Full dependency and executable action review pending.
+
+### 17 — nginx
+- Fork of `nginx/nginx`; current `master` SHA: `0e0c6edd90593a43d05ef921c046cf284035b1ed`.
+- Root README and BSD-2-Clause license inspected; repository is a web server codebase.
+- Prior registry snapshot reported 5 commits behind; current divergence was not recomputed.
+- Product fit: infrastructure/edge-server reference only. CLIENTFLOW should not vendor a web server implementation.
+- Disposition: **CONFIGURATION REFERENCE ONLY**. Hosting, TLS, reverse proxy and security configuration require a separately maintained deployment design.
+
+### 18 — security-audit-skill
+- Fork of `cloudflare/security-audit-skill`; current `main` SHA: `c1c8a8c1471069fb0e188eeaff69b8e8db6564a8`.
+- Root README and MIT LICENSE inspected. README describes a coding-agent security auditor using reconnaissance, coverage-led hunting, candidate validation and structured output.
+- Prior registry identifies an exact duplicate module already present in Godown.
+- Product fit: internal security-process reference only, not CRM runtime.
+- Disposition: **DUPLICATE — DO NOT IMPORT A SECOND COPY**. Any use of security-audit instructions must be reviewed as untrusted tooling and cannot replace independent security testing.
+
+### 19 — CLI-Anything
+- Fork of `HKUDS/CLI-Anything`; current `main` SHA: `34f519533bc175d2fe287ab8316b0dd99bb9cc43d`.
+- Root README and Apache-2.0 LICENSE inspected. README describes exposing desktop/software capabilities through agent-native CLIs. Root SECURITY policy is present. No root `requirements.txt` was found; full language-specific manifests were not enumerated.
+- Prior registry snapshot reported upstream-equal; current divergence was not recomputed.
+- Product fit: none for core CRM. Potential future isolated operator tooling only.
+- Disposition: **HOLD — NO CLIENTFLOW RUNTIME USE**. Any future adapter requires command allowlists, sandboxing, least privilege, output validation and human approval for state-changing actions.
+
+### 20 — openvino
+- Fork of `openvinotoolkit/openvino`; current `master` SHA: `ca3fdc5da6c8d24d8324c4b2542a850cd39604f6`.
+- Root README and Apache-2.0 LICENSE inspected. Root pyproject.toml requires Python >=3.11 and declares NumPy and CMake constraints; native/runtime components and model artifacts need separate review.
+- Prior registry snapshot reported 127 commits behind; current divergence was not recomputed.
+- Product fit: none for CLIENTFLOW MVP; optional isolated inference research only if a validated AI use case exists.
+- Disposition: **REFERENCE ONLY — NO MODEL RUNTIME IN MVP**. Model weights, datasets, hardware requirements and downstream dependencies have separate rights/security considerations.
+
+## 6. Batch 2 result
+
+| Candidate | CLIENTFLOW fit | Current disposition | Deep review state |
+|---|---|---|---|
+| 11 OpenClaw | None for MVP | Hold; isolated runtime only if justified | README, MIT, SECURITY, package/Docker evidence; full dependency/security review pending |
+| 12 Superpowers | Dev workflow only | Reference | README, MIT, package metadata |
+| 13 Plugins | None | Blocked missing license | README present; no root LICENSE/NOTICE |
+| 14 Diagram Design | Documentation only | Reference | README, MIT, SECURITY |
+| 15 Stitch Skills | Design reference only | Duplicate; no second import | README, Apache-2.0, SECURITY |
+| 16 OpenSRE | CI/CD operations only | Reference | README, Apache-2.0, SECURITY, pyproject |
+| 17 NGINX | Infrastructure only | Config reference | README, BSD-2-Clause |
+| 18 Security Audit Skill | Security process only | Duplicate; no second import | README, MIT |
+| 19 CLI-Anything | None for MVP | Hold; sandbox only if later approved | README, Apache-2.0, SECURITY; dependency inventory incomplete |
+| 20 OpenVINO | None for MVP | Research reference | README, Apache-2.0, pyproject |
+
+**Batch 2 source-to-product classification: 10/10.** Root README/license and selected manifest evidence were inspected as recorded above.  
+**Full legal clearance: 0/10. Security review: 0/10. Dependency/SBOM review: 0/10. Code transfer: 0/10.**
+
+## 7. All 30 — CLIENTFLOW product-fit routing
+
+The following entries retain the canonical registry's prior route/rights decision and add a CLIENTFLOW fit assessment. Batch 3 entries remain **catalog-level triage only**, not deep source audits.
 
 | # | Candidate | CLIENTFLOW fit | Current route / stop condition |
 |---:|---|---|---|
@@ -198,7 +288,7 @@ Use the CLIENTFLOW product itself as the owner of its domain and data. Keep the 
 5. Add import/export, audit, retention and deletion tests.
 6. Only then assess optional integrations individually.
 
-## 7. Next audit work
+## 9. Next audit work
 
 - **Batch 2 (11–20):** pin current source SHAs; inspect full license/NOTICE, upstream delta, manifests/lockfiles, executable permissions and duplicate modules. Prioritize OpenClaw, Plugins, Stitch Skills, Security Audit Skill and CLI-Anything stop conditions.
 - **Batch 3 (21–30):** pin current source SHAs; inspect model/data/media rights, privacy, notices, external actions and stale fork divergence.
@@ -206,7 +296,7 @@ Use the CLIENTFLOW product itself as the owner of its domain and data. Keep the 
 - Produce one candidate dossier per resource only when source evidence has actually been inspected.
 - No candidate moves from HOLD without explicit per-resource Owner approval.
 
-## 8. Safety and execution record
+## 10. Safety and execution record
 
 | Action | Result |
 |---|---|
@@ -221,7 +311,8 @@ Use the CLIENTFLOW product itself as the owner of its domain and data. Keep the 
 | Full dependency/SBOM audit | NOT TESTED |
 | Security/vulnerability scan | NOT TESTED |
 | Browser end-to-end / tenant isolation | NOT TESTED |
-| Batch 2/3 deep source review | NOT STARTED |
+| Batch 2 source-to-product triage | PASS — 10/10 classified; deep dependency/security review pending |
+| Batch 3 deep source review | NOT STARTED |
 | Any source code copied or transferred | NO |
 | Any upstream repository modified | NO |
 | Any Actions workflow dispatched by this audit | NO |
