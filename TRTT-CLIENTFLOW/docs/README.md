@@ -1,10 +1,10 @@
 # Documentation
 
-Store approved requirements, architecture notes, user journeys, and project planning documents here.
+Project planning, requirements, and architecture documents for TRTT-CLIENTFLOW.
 
-Suggested subfolders:
-- `requirements/`
-- `architecture/`
-- `planning/`
+## Current master document
 
-No approved product requirements or architecture documents exist yet.
+- [Master Product & Platform Blueprint](MASTER-BLUEPRINT-V1.md) — consolidated product direction, modular workspaces, interaction contract, conceptual data model, security/privacy requirements, Bangladesh-first discovery, design direction, roadmap, quality gates, and Owner decision register D-01–D-12.
+
+**Status:** Proposal — Owner review required. The document is not evidence that product features are implemented or tested.
+
