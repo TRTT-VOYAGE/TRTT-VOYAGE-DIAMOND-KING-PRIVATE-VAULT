@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "DK-PRIVATE-FORK-TASK-REGISTRY",
+  "title": "TRTT-VOYAGE Fork Repository Task Registry",
+  "observed_at": "2026-12-24",
+  "visibility_boundary": "PRIVATE_REGISTRY",
+  "discovery": {
+    "source": "GitHub repository search",
+    "query": "fork:only",
+    "owner_scope": "TRTT-VOYAGE",
+    "result_count": 332,
+    "unique_repository_count": 332,
+    "deduplicated": true,
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "page_sizes": [
+      100,
+      100,
+      100,
+      32
+    ]
+  },
+  "scope": {
+    "verified_public_fork_count": 332,
+    "private_repository_fork_count": 0,
+    "private_repository_fork_check": "Both currently identified private repositories were checked via repository metadata API; fork=false.",
+    "total_task_records": 333,
+    "coordinator_tasks": 1,
+    "repository_tasks": 332
+  },
+  "task_file": "spider-web/fork-registry/tasks.json",
+  "policy": {
+    "inventory_registration_is_not_technical_integration": true,
+    "no_default_branch_writes": true,
+    "no_automatic_upstream_sync": true,
+    "no_upstream_repository_writes": true,
+    "no_pull_requests_without_task_specific_owner_authorization": true,
+    "no_credential_or_secret_storage": true,
+    "owner_review_and_merge_required": true,
+    "statuses_must_be_evidence_based": true
+  },
+  "limitations": [
+    "fork:only search confirms fork classification for discovery; parent/source repository metadata is still pending per-task verification.",
+    "No code, branch, workflow, runtime or deployment audit has been performed by this registration.",
+    "No repositories were modified by this task."
+  ]
+}
