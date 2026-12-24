@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "repository_full_name": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING-PRIVATE-VAULT",
+  "observed_at": "2026-12-24",
+  "visibility": "private",
+  "archived": false,
+  "default_branch": "main",
+  "fork_status": "NOT_VERIFIED",
+  "registration_status": "REGISTERED",
+  "technical_connection_status": "NOT_VERIFIED",
+  "repository_content_readback": {
+    "path": "README.md",
+    "blob_sha": "7be2f049b2259e3ff89a62fdf6ca6a4ed3263c9b",
+    "findings": [
+      "README describes this repository as private continuity, protected project memory, append-only decisions and recovery guidance.",
+      "README requires feature branch and pull request for assistant-authored changes.",
+      "README states the Owner reviews and merges; assistant prepares PRs only.",
+      "README states that private Vault content must not flow to public repositories without authorization."
+    ]
+  },
+  "spider_web_role": "Private registry host and one of the two private inventory targets.",
+  "evidence_boundary": "This ledger is a private inventory record only. It does not prove a technical Spider Web connection.",
+  "next_action": "Assess repository-local integration points under Owner-approved scope; preserve private/public boundary."
+}
