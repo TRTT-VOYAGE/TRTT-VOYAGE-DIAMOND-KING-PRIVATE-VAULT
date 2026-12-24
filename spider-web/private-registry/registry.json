@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "DK-SPIDER-WEB-PRIVATE-REGISTRY",
+  "title": "DIAMOND KING — Private Spider Web Registry",
+  "observed_at": "2026-12-24",
+  "visibility_boundary": "PRIVATE_ONLY",
+  "purpose": "Privately inventory the two private TRTT-VOYAGE repositories without exposing their identities or metadata in public repositories.",
+  "policy": {
+    "public_registry_must_not_reference_private_repositories": true,
+    "credentials_or_secrets_allowed": false,
+    "repository_registration_is_not_technical_integration": true,
+    "no_cross_repository_writes_without_separate_owner_authorization": true,
+    "no_direct_default_branch_writes": true,
+    "assistant_prepares_pull_requests_only": true,
+    "owner_reviews_and_merges": true
+  },
+  "summary": {
+    "private_repository_count": 2,
+    "registered_count": 2,
+    "technical_connections_verified": 0,
+    "technical_connections_not_verified": 2
+  },
+  "repositories": [
+    {
+      "repository_full_name": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING-PRIVATE-VAULT",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "registry_host": true,
+      "ledger_path": "spider-web/private-registry/ledgers/TRTT-VOYAGE-DIAMOND-KING-PRIVATE-VAULT.json",
+      "registration_status": "REGISTERED",
+      "technical_connection_status": "NOT_VERIFIED",
+      "evidence_scope": "GitHub repository search metadata and default-branch README read-back",
+      "next_action": "Owner-approved, repository-local technical integration assessment; no changes made to this repository's main branch."
+    },
+    {
+      "repository_full_name": "TRTT-VOYAGE/DR-DK-IDEAS-GODOWN",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "registry_host": false,
+      "ledger_path": "spider-web/private-registry/ledgers/DR-DK-IDEAS-GODOWN.json",
+      "registration_status": "REGISTERED",
+      "technical_connection_status": "NOT_VERIFIED",
+      "evidence_scope": "GitHub repository search metadata",
+      "next_action": "Owner-approved, repository-local technical integration assessment; no changes made to this repository."
+    }
+  ],
+  "limitations": [
+    "Fork status was not returned by the repository search response and is NOT_VERIFIED.",
+    "Registration does not prove dependencies, runtime connectivity, code ownership, CI integration, or operational readiness.",
+    "No private repository identifiers or metadata are to be copied into public registries, issues, PRs, logs, or documentation."
+  ]
+}

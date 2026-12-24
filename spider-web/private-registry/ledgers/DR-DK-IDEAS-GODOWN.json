@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "repository_full_name": "TRTT-VOYAGE/DR-DK-IDEAS-GODOWN",
+  "observed_at": "2026-12-24",
+  "visibility": "private",
+  "archived": false,
+  "default_branch": "main",
+  "fork_status": "NOT_VERIFIED",
+  "registration_status": "REGISTERED",
+  "technical_connection_status": "NOT_VERIFIED",
+  "repository_content_readback": {
+    "path": "README.md",
+    "blob_sha": "efe26a8cf231f25b38b1a7cad072b6bacd4b61d6",
+    "findings": [
+      "README content includes an ideas/research warehouse context and links to other TRTT Voyage project repositories.",
+      "The repository's exact identity was confirmed from GitHub repository metadata; README labels are not used to override the canonical repository name."
+    ]
+  },
+  "spider_web_role": "Private ideas and research repository; exact operational role requires further repository-local review.",
+  "evidence_boundary": "This ledger is a private inventory record only. README links are portfolio references, not proof of technical integration.",
+  "next_action": "Review repository structure, governance and candidate integration interfaces without copying private data to public repositories."
+}
