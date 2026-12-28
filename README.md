@@ -351,4 +351,4 @@ Each image is the official visual asset used by that hub's own README. Select an
 > **Output:** Curated private continuity records, append-only decisions, and recovery guidance; no public export.  
 > **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md) · [Private Vault protection rules](operations/PROTECTION-RULES.md)
 
-**Private cohort register:** [Wave 2 — Private Kismis Identity & Hub Routing](spider-web/private-registry/wave-2-private-kismis-identities.md). This register is private-only and must not be copied to public surfaces.
+**Private cohort register:** [Wave 2 — Private Kismis Identity & Hub Routing](docs/handbook/private-kismis-identities.md). This register is private-only and must not be copied to public surfaces.
