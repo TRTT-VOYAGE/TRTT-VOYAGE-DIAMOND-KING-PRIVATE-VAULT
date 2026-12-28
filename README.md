@@ -340,3 +340,15 @@ Each image is the official visual asset used by that hub's own README. Select an
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Wave 2 — Private Spider Web identity
+
+> **Repo Name:** TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING-PRIVATE-VAULT  
+> **Job:** Private continuity, protected project memory, append-only decisions, evidence pointers, and recovery guidance.  
+> **Connects To:** README portfolio/navigation references to the six operating hubs; no API, shared-data, CI, or runtime connection is verified.  
+> **Input:** Owner-approved project memory, decisions, recovery guidance, and evidence pointers; never credentials or recovery secrets.  
+> **Output:** Curated private continuity records, append-only decisions, and recovery guidance; no public export.  
+> **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md) · [Private Vault protection rules](operations/PROTECTION-RULES.md)
+
+**Private cohort register:** [Wave 2 — Private Kismis Identity & Hub Routing](spider-web/private-registry/wave-2-private-kismis-identities.md). This register is private-only and must not be copied to public surfaces.
